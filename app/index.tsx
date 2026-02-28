@@ -1,0 +1,15 @@
+import React from "react"
+import { Text, View } from "react-native"
+import { SafeAreaView } from "react-native-safe-area-context"
+
+const App = () => {
+  return (
+    <SafeAreaView>
+      <View className="mt-6 mx-2.5">
+        <Text className="text-5xl font-work-black">Hola mundo ...</Text>
+      </View>
+    </SafeAreaView>
+  )
+}
+
+export default App
